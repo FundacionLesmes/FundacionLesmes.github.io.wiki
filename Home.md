@@ -8,7 +8,7 @@
 |||Página 5 de 6|
 |Rev. **9**|Fecha entrada en vigor:|**15/10/20**|
 
-
+![Organigrama](https://github.com/FundacionLesmes/FundacionLesmes.github.io/blob/main/charts/PC-04.png)
 |**1. OBJETO.**|
 | - |
 |<p>Definir el sistema de actuación establecido por la Fundación Lesmes para el tratamiento y resolución de las **no conformidades** detectadas en los materiales, servicios, productos o en las actividades realizadas, así como las **reclamaciones** presentadas por clientes o personas usuarias y para el establecimiento e implantación de **acciones correctivas** (para evitar la repetición de no conformidades) y **preventivas** (para evitar la aparición de no conformidades potenciales).</p><p>Asimismo, definir el sistema de actuación para el tratamiento de la **identificación de Peligros** para la Seguridad y Salud en el Trabajo (SST) o de la **identificación de Aspectos Ambientales**, realizadas por las personas trabajadoras de la Fundación Lesmes y sus Empresas.</p>|
